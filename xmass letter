@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang=“en”>
+<head>
+<meta charset=“UTF-8”>
+<meta name=“viewport” content=“width=device-width, initial-scale=1.0”>
+<title>A Letter for You</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080808;
+    color: white;
+    font-family: Georgia, serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow-x: hidden;
+}
+
+/* INTRO SCREEN */
+
+.intro {
+    text-align: center;
+    animation: fadeIn 2s ease;
+    padding: 20px;
+}
+
+.intro p {
+    font-size: 17px;
+    letter-spacing: 1px;
+    margin-bottom: 25px;
+    color: #eee;
+    font-style: italic;
+}
+
+button {
+    background: #eee;
+    color: #111;
+    border: none;
+    padding: 9px 22px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-family: Georgia, serif;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #aaa;
+    transform: scale(1.05);
+}
+
+/* LETTER */
+
+.letter-container {
+    display: none;
+    perspective: 1000px;
+    padding: 25px;
+    width: 100%;
+    justify-content: center;
+}
+
+.paper {
+    position: relative;
+    width: min(90vw, 500px);
+    min-height: 580px;
+    background:
+        repeating-linear-gradient(
+            transparent,
+            transparent 35px,
+            #dedede 36px
+        ),
+        #eeeeeb;
+    color: #333;
+    padding: 55px 30px 45px 75px;
+    transform: rotate(-2deg);
+    border-radius: 4px;
+    box-shadow: 0 10px 50px rgba(255,255,255,0.12);
+    animation: appear 1.5s ease forwards;
+}
+
+/* NOTEBOOK HOLES */
+
+.holes {
+    position: absolute;
+    top: 15px;
+    left: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 23px;
+}
+
+.holes span {
+    width: 13px;
+    height: 13px;
+    background: #111;
+    border-radius: 50%;
+    box-shadow: inset 1px 1px 2px #777;
+}
+
+/* LETTER TEXT */
+
+.letter-text {
+    font-family: “Courier New”, monospace;
+    font-size: clamp(11px, 2.7vw, 15px);
+    line-height: 1.9;
+    white-space: pre-wrap;
+    letter-spacing: -0.5px;
+}
+
+#message {
+    min-height: 420px;
+}
+
+/* ROSE */
+
+.rose {
+    position: absolute;
+    bottom: 65px;
+    right: 35px;
+    font-size: 30px;
+    opacity: 0.45;
+    transform: rotate(-15deg);
+}
+
+/* ANIMATIONS */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: rotate(-2deg) translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: rotate(-2deg) translateY(0);
+    }
+}
+
+@media(max-width: 400px) {
+    .paper {
+        padding-left: 55px;
+        padding-right: 18px;
+        min-height: 550px;
+    }
+
+    .holes {
+        left: 10px;
+        gap: 22px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!— INTRO —>
+
+<div class=“intro” id=“intro”>
+    <p>i hope you read this, even if it’s too late.</p>
+    <button onclick=“openLetter()”>read it</button>
+</div>
+
+<!— LETTER —>
+
+<div class=“letter-container” id=“letterContainer”>
+
+    <div class=“paper”>
+
+        <div class=“holes”>
+            <span></span><span></span>
+            <span></span><span></span>
+            <span></span><span></span>
+            <span></span><span></span>
+            <span></span><span></span>
+            <span></span><span></span>
+            <span></span><span></span>
+        </div>
+
+        <div class=“letter-text”>
+            <div id=“message”></div>
+        </div>
+
+        <div class=“rose”>🥀</div>
+
+    </div>
+</div>
+
+<script>
+
+const letter = merry xmas ! 🤶 n sya tau ni macam tiba ii but i feel like it’s time for me to tell you something i’ve kept to myself for quite a long time. 
+took me until now to find the courage to kasitau kamu sbb nda mau ruin our friendship… well n i think tau suda kamu apa saya mau cakap , 
+so i won’t make it too obvious hahaha yolo . i’ve liked you since tahun 3 and i guess those feelings stayed longer than i expected lol 
+until kmuu ada suda gelpren idk around form 4 or 5. Jadi situ ler sya start belajar keep moving forward haaa gituu dan kalo kamu tertanya 
+knapa baru skrang mau kasitau , its bcs i’ve spent years holding on to a feeling that i knew mmg takkan kemana ii n i just wanted to be
+honest with myself and finally let it out. I don’t want to be delusional oso like idk man …not expect anything from you dho , n i’m not 
+telling u this to change anything antara kiter , n we still can be remain as a friend , i just thought it was something worth saying 
+before leaving it in the past , before 2026 ends …maybe we are meant to meet but not to be . sya harap ur journey growing in God continues
+n full of blessings too . semoga tahun depan menjadi tahun berkat kamu n semua yg kmu mau terjadi . may God continue to guide u in 
+everything you do . anyway, saya rasa itu ja kot n if kmu nda mau balas ni pun i is okay jerr hoho i know , take ur time n if kamu mau 
+ignore saya pun okay jer .. saya pun respect ur pilihan n xmau kmu rasa tak selesa sbb ni , sya juga faham if things may not be the same 
+on your side, and that’s completely okayyy bang  . its just mau kasitau kmu jer while still respecting ur feelings n boundaries . n don’t
+worry im not forcing you anything it’s just luahan dari hati haa gitu and merry christmas , God bless u . 🎄
+
+function openLetter() {
+
+    document.getElementById(“intro”).style.display = “none”;
+
+    const container = document.getElementById(“letterContainer”);
+    container.style.display = “flex”;
+    const message = document.getElementById(“message”);
+    let index = 0;
+
+    function typeWriter() {
+
+        if (index < letter.length) {
+
+            message.textContent += letter.charAt(index);
+            index++;
+
+            setTimeout(typeWriter, 45);
+
+        }
+
+    }
+
+    setTimeout(typeWriter, 1000);
+}
+
+</script>
+
+</body>
+</html>
